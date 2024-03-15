@@ -16,9 +16,9 @@ yarn run poetry install # sets up the python environment, this must be done befo
 ## Getting Started
 
 - Usage:
-  - [Project Structure](Project-Structure.md)
-  - [Configuration](Configuration.md)
+  - [[Project Structure | Project-Structure]]
+  - [[Usage]]
 
 ## Development
 
-[Contributing](Contributing.md)
+[[Contributing | Contributing]]
